@@ -1,0 +1,111 @@
+{
+  "application_settings": {
+    "resume_path": "assets/dummy.pdf",
+    "search_keywords": "Junior Software Engineer",
+    "search_location": "Worldwide",
+    "job_url": ""
+  },
+  "job_preferences": {
+    "current_ctc": "0",
+    "expected_ctc": "1000",
+    "notice_period": "0",
+    "available_to_start": "Immediately",
+    "preferred_work_model": "Remote or Hybrid",
+    "willing_to_relocate": "Yes",
+    "willing_to_commute": "Yes",
+    "willing_to_work_onsite": "Yes",
+    "requires_visa_sponsorship": "No",
+    "desired_roles": [
+      "Frontend Developer",
+      "Backend Developer",
+      "Software Engineer"
+    ]
+  },
+  "demographics_and_compliance": {
+    "clearance_status": "No Clearance",
+    "ethnicity_or_race": "Prefer not to say",
+    "gender": "Prefer not to say",
+    "veteran_status": "No",
+    "disability_status": "No"
+  },
+  "experience_metrics": {
+    "general_experience_years": "1",
+    "known_tech_experience_years": "1",
+    "technical_skills_years": {
+      "Python": 1,
+      "JavaScript": 1,
+      "React.js": 1,
+      "Node.js": 1,
+      "Git": 1
+    },
+    "industry_experience_years": {
+      "IT Services and Consulting": 1
+    }
+  },
+  "1_contact_information": {
+    "first_name": "YourFirstName",
+    "last_name": "YourLastName",
+    "phone_number": "+1 555 000 0000",
+    "professional_email": "you@example.com",
+    "city": "Your City",
+    "state": "Your State",
+    "country": "Your Country",
+    "linkedin_url": "https://linkedin.com/in/yourusername",
+    "portfolio_url": "https://yourportfolio.com"
+  },
+  "2_professional_summary": "Write a short summary about your profile.",
+  "3_skills": {
+    "hard_skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Time Management",
+      "Problem-solving"
+    ]
+  },
+  "4_work_experience": [
+    {
+      "job_title": "Software Engineer",
+      "company_name": "Example Company",
+      "location": "Remote",
+      "dates": "Jan 2024 - Present",
+      "details": [
+        "Built backend APIs and automation workflows.",
+        "Improved performance and reliability of internal tools."
+      ]
+    }
+  ],
+  "5_education": [
+    {
+      "degree": "BS Computer Science",
+      "school": "Example University",
+      "location": "Example City",
+      "year": "2025"
+    }
+  ],
+  "6_projects": [
+    {
+      "project_title": "LinkedIn Autopilot",
+      "description": "Automation assistant for job applications using Playwright and AI."
+    }
+  ],
+  "7_certifications": [
+    "Example Certification"
+  ],
+  "8_additional": {
+    "languages": [
+      "English"
+    ],
+    "volunteer": [
+      "Community Mentor"
+    ],
+    "awards": [
+      "Hackathon Finalist"
+    ]
+  }
+}

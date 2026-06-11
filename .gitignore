@@ -1,0 +1,44 @@
+# Environment and local settings
+.env
+.env.*
+!.env.example
+.venv/
+.vscode/
+.idea/
+.history/
+
+# Local private data
+config/data.json
+runtime/
+
+# Keep only sample resume tracked
+assets/*
+!assets/dummy.pdf
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+token.json
+service-account*.json
+secrets*.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Runtime outputs
+*.log
+login_error_debug.png
+
+# OS artifacts
+.DS_Store
+Thumbs.db

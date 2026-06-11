@@ -1,0 +1,5 @@
+playwright>=1.43.0
+playwright-stealth>=1.0.6
+rich>=13.7.0
+google-genai>=0.8.0
+python-dotenv>=1.0.0

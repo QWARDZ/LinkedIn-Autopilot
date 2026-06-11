@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-autopilot"
+version = "0.1.0"
+description = "LinkedIn Easy Apply automation with Playwright, AI-assisted answers, runtime state tracking, and session reporting"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "playwright>=1.43.0",
+  "playwright-stealth>=1.0.6",
+  "rich>=13.7.0",
+  "google-genai>=0.8.0",
+  "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+linkedin-autopilot = "src.app:run"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
